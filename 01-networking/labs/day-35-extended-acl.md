@@ -1,4 +1,4 @@
-# Day 36 Lab: Extended ACLs
+# Day 35Lab: Extended ACLs
 
 ## Objective
 
@@ -6,7 +6,7 @@ Configure extended access control lists (ACLs) on R1 to enforce three network po
 
 ## Topology
 
-![Network Topology](../lab-photos/day-36-extended-acl.png)
+![Network Topology](../lab-photos/day-35-extended-acl.png)
 
 ## Networks
 
